@@ -20,7 +20,7 @@ support for paleoclimate Observing System Simulation Experiments (OSSEs).
 [![status: active](https://img.shields.io/badge/status-active-brightgreen.svg)](#status)
 
 > **Status — released, actively developed.**
-> `pypfda` is the open-source engine behind a paper in preparation for
+> `pypfda` is the open-source engine behind a paper under review at
 > *Geoscientific Model Development* ([Fallah et al., 2026](#citing-pypfda)).
 > The core particle filter, weight / ESS / resampling primitives,
 > observation tempering, post-resample inflation, max-weight degeneracy
@@ -352,8 +352,8 @@ If you use `pypfda` in published work, please cite the software (via the
 
 > Fallah, B., Huiskamp, W., & Goosse, H. (2026). pypfda v1.0: An
 > open-source, model-agnostic particle-filter engine for online
-> sequential paleo data assimilation in Earth system models. In
-> preparation for *Geoscientific Model Development*.
+> sequential paleo data assimilation in Earth system models. Under
+> review at *Geoscientific Model Development*.
 
 A BibTeX snippet is provided in [CITATION.cff](CITATION.cff).
 
